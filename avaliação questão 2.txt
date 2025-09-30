@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class zelia{
+    public static void main (String[] args){
+        Scanner dteclado= new Scanner(System.in);
+        double temperatura,fahrenheit,kelvin;
+         System.out.println("digite a temperatura");
+         temperatura= dteclado.nextDouble();
+         fahrenheit=(temperatura*9/5)+32;
+         kelvin=temperatura+273.15;
+         System.out.println("a temperatura em celsius"+ temperatura);
+         System.out.println("a temperatura em fahrenheit"+fahrenheit);
+         System.out.println("a temperatura em kelvin"+kelvin);
+     }
+      }
